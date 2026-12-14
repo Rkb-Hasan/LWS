@@ -17,7 +17,7 @@ const cartReducer = (state, action) => {
       };
 
     default:
-      throw new Error("Action not founds");
+      throw new Error("Action not found");
   }
 };
 
